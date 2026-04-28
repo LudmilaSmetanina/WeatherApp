@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\WeatherApp\\WeatherApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1BCEF7DD-728F-485D-A029-CE1554897095}|WeatherApp\\WeatherApp.csproj|c:\\users\\user\\weatherapp\\weatherapp\\weatherapp\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BCEF7DD-728F-485D-A029-CE1554897095}|WeatherApp\\WeatherApp.csproj|solutionrelative:weatherapp\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BCEF7DD-728F-485D-A029-CE1554897095}|WeatherApp\\WeatherApp.csproj|c:\\users\\user\\weatherapp\\weatherapp\\weatherapp\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{1BCEF7DD-728F-485D-A029-CE1554897095}|WeatherApp\\WeatherApp.csproj|solutionrelative:weatherapp\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\User\\WeatherApp\\WeatherApp\\WeatherApp\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "WeatherApp\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\User\\WeatherApp\\WeatherApp\\WeatherApp\\MainPage.xaml.cs",
+              "RelativeToolTip": "WeatherApp\\MainPage.xaml.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAowBwAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T03:32:19.265Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\User\\WeatherApp\\WeatherApp\\WeatherApp\\MainPage.xaml",
+              "RelativeDocumentMoniker": "WeatherApp\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\User\\WeatherApp\\WeatherApp\\WeatherApp\\MainPage.xaml",
+              "RelativeToolTip": "WeatherApp\\MainPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-28T03:21:55.84Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
